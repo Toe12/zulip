@@ -7,13 +7,15 @@
         src: url({{{favicon_font_url_html}}}) format('truetype');
         }
     </style>
-    <circle cx="8" cy="8" r="8" fill="#fff" />
-    <g transform="translate(8 8) scale(0.082) translate(-86 -78)">
-        <line x1="52" y1="20" x2="52" y2="116" stroke="#111827" stroke-width="12" stroke-linecap="round" />
-        <circle cx="88" cy="84" r="32" fill="none" stroke="#111827" stroke-width="12" />
-        <circle cx="88" cy="84" r="8" fill="#6366F1" />
-        <line x1="46" y1="136" x2="126" y2="136" stroke="#6366F1" stroke-width="8" stroke-linecap="round" />
-    </g>
+    <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="16" y2="16" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#2450E0" />
+            <stop offset="0.5" stop-color="#2C6BED" />
+            <stop offset="1" stop-color="#22C1E6" />
+        </linearGradient>
+    </defs>
+    <rect width="16" height="16" rx="3.6" fill="url(#g)" />
+    <path transform="translate(8 8) scale(0.0625) translate(-128 -128)" fill="#fff" fill-rule="evenodd" d="M66 65A17 17 0 0 1 100 65V107.5A56 56 0 1 1 134 208H83A17 17 0 0 1 66 191ZM101 152a9 9 0 1 0 18 0a9 9 0 1 0-18 0ZM125 152a9 9 0 1 0 18 0a9 9 0 1 0-18 0ZM149 152a9 9 0 1 0 18 0a9 9 0 1 0-18 0Z" />
     <text x="15" y="15" text-anchor="end"
       font-family="'Source Sans 3'" font-weight="bold" letter-spacing="-0.5"
       fill="white" stroke="white" stroke-width="2" stroke-linejoin="round" opacity=".5"
