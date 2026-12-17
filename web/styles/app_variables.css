@@ -769,8 +769,8 @@
         hsl(0deg 0% 13.5%)
     );
     --color-selected-message-outline: light-dark(
-        hsl(167deg 100% 33% / 60%),
-        hsl(167deg 100% 33% / 70%)
+        hsl(220deg 84% 55% / 60%),
+        hsl(220deg 84% 55% / 70%)
     );
     --color-selected-gif-in-grid-picker: light-dark(
         hsl(217deg 75% 59%),
@@ -882,7 +882,7 @@
         hsl(240deg 100% 50% / 7%),
         hsl(240deg 100% 75% / 20%)
     );
-    --color-unread-marker: hsl(167deg 100% 33%);
+    --color-unread-marker: hsl(220deg 84% 55%);
     --color-masked-unread-marker: light-dark(
         hsl(0deg 0% 80%),
         hsl(0deg 0% 30%)
@@ -1113,7 +1113,7 @@
         hsl(0deg 0% 0%),
         hsl(0deg 0% 100%)
     );
-    --color-background-animated-button-hover: hsl(167deg 100% 33%);
+    --color-background-animated-button-hover: hsl(220deg 84% 55%);
     --color-invalid-input-border: light-dark(
         hsl(3deg 57% 33%),
         hsl(3deg 73% 74%)
@@ -1127,11 +1127,11 @@
         hsl(0deg 0% 100%),
         hsl(0deg 0% 0% / 20%)
     );
-    --color-stream-group-row-checked-icon: hsl(167deg 100% 33%);
-    --color-stream-group-row-checked-icon-hover: hsl(167deg 100% 25%);
+    --color-stream-group-row-checked-icon: hsl(220deg 84% 55%);
+    --color-stream-group-row-checked-icon-hover: hsl(221deg 75% 46%);
     --color-stream-group-row-checked-icon-disabled: light-dark(
-        hsl(167deg 100% 33% / 100%),
-        hsl(167deg 100% 33% / 50%)
+        hsl(220deg 84% 55% / 100%),
+        hsl(220deg 84% 55% / 50%)
     );
     --color-stream-group-row-plus-icon: light-dark(
         hsl(0deg 0% 72%),
@@ -1168,19 +1168,19 @@
         color-mix(in srgb, hsl(0deg 0% 100%) 5%, hsl(0deg 0% 11%))
     );
     --color-background-recent-view-unread-row: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 33%) 6%, hsl(0deg 0% 100%)),
-        color-mix(in oklch, hsl(166deg 70% 65%) 12%, hsl(0deg 0% 15%))
+        color-mix(in oklch, hsl(220deg 84% 55%) 6%, hsl(0deg 0% 100%)),
+        color-mix(in oklch, hsl(220deg 84% 70%) 12%, hsl(0deg 0% 15%))
     );
     --color-background-recent-view-unread-row-hover: light-dark(
         color-mix(
             in srgb,
             hsl(0deg 0% 0%) 5%,
-            color-mix(in oklch, hsl(167deg 100% 33%) 6%, hsl(0deg 0% 100%))
+            color-mix(in oklch, hsl(220deg 84% 55%) 6%, hsl(0deg 0% 100%))
         ),
         color-mix(
             in srgb,
             hsl(0deg 0% 100%) 5%,
-            color-mix(in oklch, hsl(166deg 70% 65%) 12%, hsl(0deg 0% 15%))
+            color-mix(in oklch, hsl(220deg 84% 70%) 12%, hsl(0deg 0% 15%))
         )
     );
     --color-recent-view-link-unread: light-dark(
@@ -1258,8 +1258,8 @@
         hsl(0deg 0% 0% / 40%)
     );
     --color-compose-send-button-icon-color: hsl(0deg 0% 100%);
-    --color-compose-send-button-background: hsl(167deg 100% 33%);
-    --color-compose-send-button-background-interactive: hsl(167deg 100% 25%);
+    --color-compose-send-button-background: hsl(220deg 84% 55%);
+    --color-compose-send-button-background-interactive: hsl(221deg 75% 46%);
     --color-compose-send-button-focus-border: hsl(232deg 20% 10%);
     --color-compose-send-button-focus-shadow: light-dark(
         hsl(230deg 100% 20%),
@@ -1605,22 +1605,22 @@
     );
 
     /* Link colors */
-    --color-text-link: light-dark(hsl(198deg 98% 36%), hsl(198deg 79% 62%));
+    --color-text-link: light-dark(hsl(221deg 75% 48%), hsl(220deg 84% 70%));
     --color-text-link-decoration: light-dark(
-        color-mix(in oklch, hsl(198deg 98% 36%) 20%, transparent),
-        color-mix(in oklch, hsl(198deg 79% 62%) 20%, transparent)
+        color-mix(in oklch, hsl(221deg 75% 48%) 20%, transparent),
+        color-mix(in oklch, hsl(220deg 84% 70%) 20%, transparent)
     );
     --color-text-link-hover: light-dark(
-        hsl(198deg 90% 43%),
-        hsl(198deg 79% 68%)
+        hsl(220deg 84% 55%),
+        hsl(220deg 87% 76%)
     );
     --color-text-link-decoration-hover: light-dark(
-        color-mix(in oklch, hsl(198deg 90% 43%) 70%, transparent),
-        color-mix(in oklch, hsl(198deg 79% 68%) 70%, transparent)
+        color-mix(in oklch, hsl(220deg 84% 55%) 70%, transparent),
+        color-mix(in oklch, hsl(220deg 87% 76%) 70%, transparent)
     );
     --color-text-link-active: light-dark(
-        hsl(198deg 98% 30%),
-        hsl(198deg 79% 62%)
+        hsl(221deg 77% 40%),
+        hsl(220deg 84% 70%)
     );
     /* These colors are from Bootstrap. */
     --color-text-generic-link: #08c;
@@ -2468,44 +2468,44 @@
         color-mix(in oklch, hsl(0deg 0% 100%) 85%, transparent)
     );
     --color-background-brand-solid-action-button: light-dark(
-        hsl(167deg 100% 33%),
-        hsl(167deg 100% 21%)
+        hsl(220deg 84% 55%),
+        hsl(221deg 77% 38%)
     );
     --color-background-brand-solid-action-button-hover: light-dark(
-        hsl(167deg 100% 28%),
-        hsl(167deg 100% 24%)
+        hsl(221deg 75% 48%),
+        hsl(221deg 77% 42%)
     );
     --color-background-brand-solid-action-button-active: light-dark(
-        hsl(167deg 100% 24%),
-        hsl(167deg 100% 21%)
+        hsl(221deg 77% 42%),
+        hsl(221deg 77% 38%)
     );
     --color-text-brand-subtle-action-button: light-dark(
-        hsl(167deg 100% 20%),
-        hsl(166deg 70% 70%)
+        hsl(221deg 77% 36%),
+        hsl(220deg 87% 76%)
     );
     --color-background-brand-subtle-action-button: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 33%) 12%, transparent),
-        color-mix(in oklch, hsl(166deg 70% 65%) 12%, transparent)
+        color-mix(in oklch, hsl(220deg 84% 55%) 12%, transparent),
+        color-mix(in oklch, hsl(220deg 84% 70%) 12%, transparent)
     );
     --color-background-brand-subtle-action-button-hover: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 33%) 17%, transparent),
-        color-mix(in oklch, hsl(166deg 70% 65%) 17%, transparent)
+        color-mix(in oklch, hsl(220deg 84% 55%) 17%, transparent),
+        color-mix(in oklch, hsl(220deg 84% 70%) 17%, transparent)
     );
     --color-background-brand-subtle-action-button-active: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 33%) 22%, transparent),
-        color-mix(in oklch, hsl(166deg 70% 65%) 12%, transparent)
+        color-mix(in oklch, hsl(220deg 84% 55%) 22%, transparent),
+        color-mix(in oklch, hsl(220deg 84% 70%) 12%, transparent)
     );
     --color-text-brand-text-action-button: light-dark(
-        hsl(167deg 100% 26%),
-        hsl(166deg 70% 65%)
+        hsl(221deg 75% 46%),
+        hsl(220deg 84% 70%)
     );
     --color-background-brand-text-action-button-hover: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 15%) 5%, transparent),
-        color-mix(in oklch, hsl(166deg 70% 60%) 14%, transparent)
+        color-mix(in oklch, hsl(221deg 77% 28%) 5%, transparent),
+        color-mix(in oklch, hsl(220deg 82% 65%) 14%, transparent)
     );
     --color-background-brand-text-action-button-active: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 15%) 10%, transparent),
-        color-mix(in oklch, hsl(166deg 70% 60%) 18%, transparent)
+        color-mix(in oklch, hsl(221deg 77% 28%) 10%, transparent),
+        color-mix(in oklch, hsl(220deg 82% 65%) 18%, transparent)
     );
     /* Action buttons -- Info Variant */
     --color-text-info-solid-action-button: light-dark(
@@ -2704,28 +2704,28 @@
     );
     /* Icon buttons -- Brand Variant */
     --color-text-brand-icon-button: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 26%) 70%, transparent),
+        color-mix(in oklch, hsl(221deg 75% 46%) 70%, transparent),
         color-mix(in oklch, hsl(246deg 96 79%) 70%, transparent)
     );
     --color-text-brand-icon-button-hover: light-dark(
-        hsl(167deg 100% 26%),
-        hsl(166deg 70% 65%)
+        hsl(221deg 75% 46%),
+        hsl(220deg 84% 70%)
     );
     --color-text-brand-icon-button-active: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 26%) 70%, transparent),
-        color-mix(in oklch, hsl(166deg 70% 65%) 70%, transparent)
+        color-mix(in oklch, hsl(221deg 75% 46%) 70%, transparent),
+        color-mix(in oklch, hsl(220deg 84% 70%) 70%, transparent)
     );
     --color-text-brand-icon-button-square-active: light-dark(
-        hsl(167deg 100% 26%),
-        hsl(166deg 70% 65%)
+        hsl(221deg 75% 46%),
+        hsl(220deg 84% 70%)
     );
     --color-background-brand-icon-button-square-hover: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 15%) 5%, transparent),
-        color-mix(in oklch, hsl(166deg 70% 60%) 14%, transparent)
+        color-mix(in oklch, hsl(221deg 77% 28%) 5%, transparent),
+        color-mix(in oklch, hsl(220deg 82% 65%) 14%, transparent)
     );
     --color-background-brand-icon-button-square-active: light-dark(
-        color-mix(in oklch, hsl(167deg 100% 15%) 10%, transparent),
-        color-mix(in oklch, hsl(166deg 70% 60%) 18%, transparent)
+        color-mix(in oklch, hsl(221deg 77% 28%) 10%, transparent),
+        color-mix(in oklch, hsl(220deg 82% 65%) 18%, transparent)
     );
     /* Icon buttons -- Info Variant */
     --color-text-info-icon-button: light-dark(
@@ -2833,7 +2833,7 @@
        aside colors. Do grep for these variable when changing them
        and confirm on CZO on whether the colors there need to change
        as well. */
-    --color-text-link-banner: hsl(198deg 98% 36%);
+    --color-text-link-banner: hsl(221deg 75% 48%);
     /* Banners - Neutral Variant */
     --color-text-neutral-banner: light-dark(
         hsl(229deg 12% 25%),
@@ -2849,8 +2849,8 @@
     );
     /* Banners - Brand Variant */
     --color-text-brand-banner: light-dark(
-        hsl(167deg 100% 20%),
-        hsl(166deg 70% 70%)
+        hsl(221deg 77% 36%),
+        hsl(220deg 87% 76%)
     );
     --color-border-brand-banner: light-dark(
         color-mix(in oklch, hsl(254deg 60% 50%) 40%, transparent),
@@ -3115,7 +3115,7 @@
     );
     --color-main-view-banner-action-link: light-dark(
         var(--color-text-generic-link),
-        hsl(198deg 79% 62%)
+        hsl(220deg 84% 70%)
     );
     --color-background-main-view-banner-moving-bar: light-dark(
         hsl(204deg 63% 85%),
